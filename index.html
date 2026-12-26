@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shahzad Waseem Akbar | BIM & CAD Portfolio</title>
+<style>
+:root{--ink:#11202b;--cream:#f2f0e8;--orange:#df6941;--sage:#718778;--line:#d4d2c8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,sans-serif;background:var(--cream);color:var(--ink)}a{text-decoration:none;color:inherit}
+nav{height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 6%;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.8rem}.mark{width:38px;height:38px;border:2px solid var(--ink);position:relative}.mark:after{content:"";position:absolute;width:20px;height:2px;background:var(--orange);right:-8px;bottom:7px;transform:rotate(-35deg)}
+.links{display:flex;gap:30px;text-transform:uppercase;font-size:.72rem;letter-spacing:.12em}.links a:hover{color:var(--orange)}
+.hero{min-height:650px;display:grid;grid-template-columns:58% 42%;border-bottom:1px solid var(--line)}
+.copy{display:flex;flex-direction:column;justify-content:center;padding:70px 9%}.eyebrow{color:var(--orange);text-transform:uppercase;font-size:.72rem;font-weight:800;letter-spacing:.17em}
+h1{font-family:Georgia,serif;font-size:clamp(65px,8vw,112px);line-height:.82;letter-spacing:-.055em;margin:22px 0;font-weight:500}h1 span{display:block;color:var(--sage);font-style:italic}
+.summary{max-width:600px;line-height:1.7;font-size:1.12rem;color:#55616a}.actions{display:flex;gap:22px;align-items:center;margin-top:35px}.button{padding:16px 22px;background:var(--ink);color:white;text-transform:uppercase;font-size:.72rem;font-weight:800;letter-spacing:.12em}.button:hover{background:var(--orange)}.textlink{border-bottom:1px solid;text-transform:uppercase;font-size:.72rem;font-weight:800;letter-spacing:.12em;padding-bottom:5px;transition:color .25s ease,border-color .25s ease}.textlink:hover{color:var(--orange);border-color:var(--orange)}
+.visual{position:relative;overflow:hidden;background:#ccd1ca url("images/portfolio-building.png") center/cover no-repeat}.visual:before{display:none}.visual:after{display:none}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}.stat{padding:26px 8%;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat strong{font-family:Georgia,serif;font-size:2.1rem}.stat-tools strong{font-size:clamp(1.05rem,1.35vw,1.3rem);line-height:1.25}.stat span{display:block;margin-top:5px;color:#74808a;font-size:.68rem;text-transform:uppercase;letter-spacing:.1em}
+section{padding:100px 9%}.heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:50px}.heading h2{font-family:Georgia,serif;font-size:clamp(42px,5vw,68px);font-weight:500;margin:8px 0 0;letter-spacing:-.04em}.heading p{max-width:430px;color:#74808a;line-height:1.7}
+.experience{background:#faf9f5}.timeline{border-top:1px solid var(--line)}.job{display:grid;grid-template-columns:180px 1fr 170px;gap:30px;padding:32px 0;border-bottom:1px solid var(--line);align-items:start}.year{color:var(--orange);font-size:.72rem;text-transform:uppercase;font-weight:800;letter-spacing:.1em}.job h3{font-family:Georgia,serif;font-size:1.55rem;margin:0 0 7px}.job p{margin:0;color:#74808a}.tag{justify-self:end;border:1px solid var(--line);border-radius:30px;padding:8px 12px;font-size:.65rem;text-transform:uppercase;letter-spacing:.08em}
+.skills{background:var(--ink);color:white;display:grid;grid-template-columns:40% 60%}.skills h2{font-family:Georgia,serif;font-size:clamp(42px,5vw,68px);font-weight:500;margin:8px 0}.skillgrid{display:grid;grid-template-columns:1fr 1fr}.skill{min-height:180px;padding:25px;border-left:1px solid #ffffff22;border-bottom:1px solid #ffffff22}.skill:nth-child(n+3){border-bottom:0}.num{color:var(--orange);font-family:Georgia,serif}.skill h3{margin:35px 0 8px}.skill p{margin:0;color:#b9c1c7;font-size:.88rem;line-height:1.6}
+.projectgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:20px}.project{height:420px;position:relative;overflow:hidden;background:#adb8b0}.project:first-child{height:860px;grid-row:span 2}.art{position:absolute;inset:0;transition:.5s}.project:first-child .art{background:#cbd2c6 url("images/ILMI-Science-Discovery.png") center 52%/cover no-repeat}.project:not(:first-child) .art{background:linear-gradient(35deg,#718079 0 35%,#a7aea7 36% 65%,#d3cfbd 66%)}.project:hover .art{transform:scale(1.03)}.projectinfo{position:absolute;left:0;right:0;bottom:0;padding:26px 30px;color:white;background:linear-gradient(transparent,#11202bd9)}.projectinfo span{font-size:.65rem;text-transform:uppercase;letter-spacing:.12em}.projectinfo h3{font-family:Georgia,serif;font-size:1.5rem;margin:7px 0 0}
+.joinery-gallery{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;gap:3px;background:#dfe3dc}.joinery-gallery img{width:100%;height:100%;object-fit:cover;object-position:center;background:#11202b}.manufacturing-gallery{position:absolute;inset:0;display:grid;grid-template-rows:58% 42%;gap:3px;background:#dfe3dc}.manufacturing-gallery img{width:100%;height:100%;object-fit:cover;background:#dfe3e6}.manufacturing-gallery .industrial-pallet{object-position:center 55%}.manufacturing-gallery .bracket-inventor{object-position:center 58%}.contact-actions{display:flex;align-items:center;gap:14px}.contact-actions .button{transition:background-color .25s ease,color .25s ease,border-color .25s ease,transform .25s ease}.contact-actions .button:hover{transform:translateY(-2px)}.contact-actions .button-secondary{background:transparent;color:var(--ink);border:1px solid var(--ink)}.contact-actions .button-secondary:hover{background:var(--orange);color:#fff;border-color:var(--orange)}
+footer{min-height:280px;display:flex;justify-content:space-between;align-items:center;padding:55px 9%;background:#e7e4da}footer h2{font-family:Georgia,serif;font-size:clamp(48px,6vw,82px);line-height:.95;letter-spacing:-.05em;margin:8px 0 28px}.meta{text-align:right;color:#74808a;line-height:1.8;font-size:.9rem}
+@media print{
+@page{size:A4;margin:10mm}
+:root{--ink:#17252e;--cream:#fff;--line:#cfd4d2}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html,body{width:100%;background:#fff;font-size:11pt}
+body{margin:0}
+nav,.links,.actions,.contact-actions{display:none!important}
+.hero{min-height:0;grid-template-columns:58% 42%;break-after:avoid}
+.copy{min-height:0;padding:18mm 7mm 12mm}
+h1{font-size:48pt}
+.summary{font-size:10pt;line-height:1.45}
+.visual{min-height:70mm}
+.stats{grid-template-columns:repeat(4,1fr);break-inside:avoid}
+.stat{padding:4mm 3mm}
+.stat strong{font-size:16pt}
+.stat-tools strong{font-size:9pt}
+.stat span{font-size:6.5pt}
+section{padding:9mm 7mm}
+.heading{margin-bottom:6mm;break-after:avoid}
+.heading h2,.skills h2{font-size:32pt}
+.heading p{font-size:9pt;line-height:1.4}
+.timeline,.job,.stat,.skill,.project,.projectgrid,.skills{break-inside:avoid}
+.job{grid-template-columns:28mm 1fr 24mm;gap:4mm;padding:4mm 0}
+.job h3{font-size:12pt}
+.job p{font-size:8.5pt;line-height:1.35}
+.skills{grid-template-columns:34% 66%;break-inside:avoid}
+.skillgrid{margin-top:0}
+.skill{min-height:32mm;padding:4mm}
+.skill h3{margin:5mm 0 2mm;font-size:10pt}
+.skill p{font-size:8pt}
+.projectgrid{grid-template-columns:1.15fr .85fr;gap:3mm}
+.project{height:78mm}
+.project:first-child{height:159mm}
+.projectinfo{padding:4mm}
+footer{min-height:0;padding:8mm 7mm;break-inside:avoid}
+footer h2{font-size:34pt}
+.meta{font-size:8pt}
+a{color:inherit}
+}
+@media(max-width:900px){.links{display:none}.hero{grid-template-columns:1fr}.copy{min-height:540px}.visual{height:400px}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.job{grid-template-columns:140px 1fr}.tag{display:none}.skills{grid-template-columns:1fr}.skillgrid{margin-top:30px}.projectgrid{grid-template-columns:1fr}.project:first-child{height:500px;grid-row:auto}.project{height:350px}}
+@media(max-width:600px){nav{height:68px}.brand{font-size:1.15rem}.copy{padding:60px 7%}h1{font-size:58px}section{padding:70px 7%}.heading{display:block}.heading p{margin-top:18px}.job{grid-template-columns:1fr;gap:9px}.skillgrid{grid-template-columns:1fr}.skill{border-bottom:1px solid #ffffff22!important}.stat-tools{padding-left:2%;padding-right:2%}.stat-tools strong{font-size:.8rem}footer{display:block}.meta{text-align:left;margin-top:25px}}
+@media(max-width:360px){.stat-tools{grid-column:1/-1;border-right:0}}
+</style>
+</head><body>
+<nav><a class="brand" href="#"><span class="mark"></span><span>SHAHZAD WASEEM AKBAR</span></a><div class="links"><a href="#experience">Experience</a><a href="#expertise">Expertise</a><a href="#work">Selected Work</a><a href="#contact">Contact</a></div></nav>
+<header class="hero"><div class="copy"><span class="eyebrow">Riyadh, Saudi Arabia · 2012—2026</span><h1>BIM <span>Engineer</span></h1><p class="summary">BIM Modeler/ BIM Lead and multidisciplinary CAD specialist with 12+ years of experience across architecture, landscape, MEP, interior fit-out, industrial products and mechanical manufacturing. Delivering coordinated models, production-ready drawings and accurate quantities from concept through execution.</p><div class="actions"><a class="button" href="#experience">Explore Experience</a><a class="textlink" href="#contact">Get in touch</a></div></div><div class="visual" aria-label="Architectural BIM visualization"></div></header>
+<div class="stats"><div class="stat"><strong>12+</strong><span>Years of Experience</span></div><div class="stat"><strong>LOD 400 </br>4D BIM</strong><span>Modeling Capability</span></div><div class="stat stat-tools"><strong>Autodesk Construction Cloud (ACC), Revizto / Navisworks Manage &amp; Oracle ACONEX</strong><span>Project Delivery</span></div><div class="stat"><strong>2026</strong><span>BIM Modeler/ BIM Lead <span>Royal Project</span></span></div></div>
+<section class="experience" id="experience"><div class="heading"><div><span class="eyebrow">Career History</span><h2>Experience</h2></div><p>A progression from technical drafting to industrial design and BIM Modeler, shaped by diverse sectors and real-world production.</p></div><div class="timeline">
+<article class="job"><div class="year">Jan 2026 — Aug 2026</div><div><h3>BIM Modeler/ BIM Lead — Metal &amp; Mechanical Fabrication</h3><p>QMI Building Metal Production Manufacturing LLC · Riyadh, Saudi Arabia</p><p>ILMI Science Discovery &amp; Innovation Center — Royal Project, MISK City.</p><p>BIM modeling and technical coordination for architectural and landscape metal elements. Work included parametric families, execution-ready shop drawings, quantity schedules, and clash coordination with structural and civil trades.</p></div><div class="tag">BIM Modeler</div></article>
+<article class="job"><div class="year">Aug 2022 — Nov 2025</div><div><h3>Landscape BIM Modeler</h3><p>EH Lands (Pvt) Limited · Lahore, Pakistan</p><p>Landscape models and parametric hardscape and planting families, with grading, drainage, utility coordination, setting-out plans, and Revit-based BOQ/MTO.</p></div><div class="tag">Landscape BIM</div></article>
+<article class="job"><div class="year">Aug 2019 — Jun 2022</div><div><h3>Interior BIM Modeler / CAD Drafter</h3><p>The Collectors Interiors &amp; Furnitures (Pvt) Limited · Peshawar, Pakistan</p><p>Interior BIM models, millwork details, ceiling and flooring layouts, customized furniture parametric families, organized documentation, and material quantity schedules.</p></div><div class="tag">Interior Designer</div></article>
+<article class="job"><div class="year">Apr 2017 — Jun 2019</div><div><h3>Industrial CAD / Product Designer</h3><p>ARCO Plastic Pvt. Ltd · Lahore, Pakistan</p><p>3D product modeling, Industrial Pallets, consumer products, CNC Products, Sheetmetal design and Die &amp; Mold concepts, technical drafting and wall-thickness reviews, tooling drawings, and Manufacturing DFM, virtual structural, static and load-bearing analysis.</p></div><div class="tag">Product Design</div></article>
+<article class="job"><div class="year">Sep 2012 — Sep 2016</div><div><h3>Mechanical Draftsman — MEP</h3><p>AHY Plastic Industry · Lahore, Pakistan</p><p><span></span>Mechanical 2D, 3D, technical drafting, shop drawings and equipment-room layouts for ducting, chilled water, plumbing, and firefighting, coordinated with architectural and structural plans.</p></div><div class="tag">MEP Drafting</div></article>
+</div></section>
+<section class="skills" id="expertise"><div><span class="eyebrow">Core Capabilities</span><h2>Professional<br>Expertise</h2></div><div class="skillgrid"><article class="skill"><span class="num">01</span><h3>BIM &amp; CAD Modeling</h3><p>Revit, AutoCAD, Civil 3D, Navisworks, Fusion 360 and SOLIDWORKS; parametric families, LOD 100–400 and as-built models.</p></article><article class="skill"><span class="num">02</span><h3>Coordination &amp; CDE</h3><p>ACC, BIM 360, Revizto and ACONEX for clash detection, submittals, transmittals and multidisciplinary reviews.</p></article><article class="skill"><span class="num">03</span><h3>Technical Production</h3><p>Shop drawings, sections, setting-out plans, installation schedules, cutting lists, BOQ and MTO extraction.</p></article><article class="skill"><span class="num">04</span><h3>Design &amp; Manufacturing</h3><p>Landscape, interiors, MEP/HVAC, plastic products, injection molds, DFM, CNC-ready files and 3D visualization.</p></article></div></section>
+<section id="work"><div class="heading"><div><span class="eyebrow">Portfolio Overview</span><h2>Selected Work</h2></div><p>Project experience spanning royal facilities, landscape developments, interior fit-out and industrial manufacturing.</p></div><div class="projectgrid"><article class="project"><div class="art"></div><div class="projectinfo"><span>Featured · Royal Project · MISK City</span><h3>ILMI Science Discovery &amp; Innovation Center</h3></div></article><article class="project"><div class="art"><div class="joinery-gallery"><img src="images/family0.png" alt="Custom marble and timber joinery detail"><img src="images/family1.png" alt="Custom timber feature wall detail"></div></div><div class="projectinfo"><span>Interiors · Furniture</span><h3>Custom Fit-Out &amp; Joinery</h3></div></article><article class="project"><div class="art"><div class="manufacturing-gallery"><img class="industrial-pallet" src="images/Industrial_Pallet.png" alt="Industrial blue and red plastic pallet"><img class="bracket-inventor" src="images/Bracket-Inventor.png" alt="Mechanical bracket inventor model"></div></div><div class="projectinfo"><span>Manufacturing · Plastic &amp; Metal</span><h3>Manufacturing Product &amp; Mechanical Design</h3></div></article></div></section>
+<footer id="contact"><div><span class="eyebrow">Let’s Collaborate</span><h2>Build with<br>precision.</h2><div class="contact-actions"><a class="button button-secondary" href="mailto:wasiimbim@gmail.com?subject=Portfolio%20Inquiry">Email Me</a><a class="button" href="https://wa.me/966502079120" target="_blank" rel="noopener noreferrer">Chat with us on WhatsApp</a></div></div><div class="meta"><div>Whatsapp +966 50 207 9120</div><div>wasiimbim@gmail.com</div><div>Transferable Iqama: 2633588286</div></div></footer>
+</body></html>
